@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cuedo Analytics | Business Intelligence &amp; Data Analytics</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#40cf93",
+              "brand-dark": "#1a232e",
+              "background-light": "#F8F9FA",
+              "background-dark": "#0A0A0A",
+              "card-border": "#111111",
+            },
+            fontFamily: {
+              display: ["Space Grotesk", "sans-serif"],
+              sans: ["Inter", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0px",
+            },
+          },
+        },
+      };
+    </script>
+<style type="text/tailwindcss">
+        .neo-brutalism-shadow {
+            box-shadow: 4px 4px 0px 0px #000;
+        }
+        .dark .neo-brutalism-shadow {
+            box-shadow: 4px 4px 0px 0px #40cf93;
+        }
+        .text-outline {
+            -webkit-text-stroke: 1px black;
+            color: transparent;
+        }
+        .dark .text-outline {
+            -webkit-text-stroke: 1px #40cf93;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-black dark:text-white font-sans transition-colors duration-300">
+<nav class="border-b-2 border-black dark:border-white sticky top-0 bg-background-light dark:bg-background-dark z-50">
+<div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center gap-12">
+<a class="flex flex-col leading-none group" href="#">
+<span class="text-2xl font-display font-bold tracking-tighter flex items-center gap-1">
+                    CUEDO<span class="text-primary material-symbols-outlined text-3xl">arrow_right_alt</span>
+</span>
+<span class="text-[10px] font-bold tracking-[0.2em] uppercase opacity-60 group-hover:text-primary transition-colors">Analytics</span>
+</a>
+<div class="hidden md:flex gap-8 font-medium">
+<a class="hover:text-primary transition-colors" href="#about">About</a>
+<a class="hover:text-primary transition-colors" href="#services">Services</a>
+<a class="hover:text-primary transition-colors" href="#why-us">Why Us</a>
+<a class="hover:text-primary transition-colors" href="#faq">Insights</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 border-2 border-black dark:border-white hover:bg-gray-100 dark:hover:bg-zinc-800 transition-colors" onclick="document.documentElement.classList.toggle('dark')">
+<span class="material-symbols-outlined align-middle dark:hidden">dark_mode</span>
+<span class="material-symbols-outlined align-middle hidden dark:inline">light_mode</span>
+</button>
+<a class="bg-primary text-black font-bold px-6 py-2 border-2 border-black neo-brutalism-shadow hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all" href="#contact">
+                Talk to Us
+            </a>
+</div>
+</div>
+</nav>
+<header class="relative overflow-hidden pt-20 pb-32 border-b-2 border-black dark:border-white">
+<div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div>
+<h1 class="text-6xl md:text-8xl font-display font-bold leading-[0.9] mb-8">
+                Turn messy <br/>
+<span class="text-primary underline decoration-primary decoration-4 underline-offset-8">data</span> into <br/>
+                decisions.
+            </h1>
+<p class="text-xl md:text-2xl mb-10 text-zinc-600 dark:text-zinc-400 max-w-lg leading-relaxed">
+                Stop drowning in spreadsheets. We build the modern data stack your business actually needs to scale.
+            </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary text-black font-bold text-lg px-8 py-4 border-2 border-black neo-brutalism-shadow hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all">
+                    Schedule a Audit
+                </button>
+<button class="bg-white dark:bg-zinc-800 text-black dark:text-white font-bold text-lg px-8 py-4 border-2 border-black dark:border-white neo-brutalism-shadow hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all">
+                    View Case Studies
+                </button>
+</div>
+<div class="flex gap-12 mt-16 pt-12 border-t border-black/10 dark:border-white/10">
+<div>
+<div class="text-4xl font-display font-bold">500TB+</div>
+<div class="text-sm uppercase tracking-widest opacity-60">Data Managed</div>
+</div>
+<div>
+<div class="text-4xl font-display font-bold">120+</div>
+<div class="text-sm uppercase tracking-widest opacity-60">Pipelines Built</div>
+</div>
+<div>
+<div class="text-4xl font-display font-bold">4.9/5</div>
+<div class="text-sm uppercase tracking-widest opacity-60">Client Satisfaction</div>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -top-10 -right-10 w-64 h-64 bg-primary/20 rounded-full blur-3xl"></div>
+<div class="relative z-10 border-2 border-black dark:border-white p-4 bg-white dark:bg-zinc-900 neo-brutalism-shadow">
+<div class="bg-zinc-100 dark:bg-zinc-800 aspect-[4/3] flex items-center justify-center relative overflow-hidden">
+<div class="absolute inset-0 opacity-20 bg-[radial-gradient(#000_1px,transparent_1px)] dark:bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px]"></div>
+<div class="w-4/5 h-4/5 border-2 border-black dark:border-primary flex items-end p-6">
+<div class="w-full">
+<div class="h-4 bg-primary mb-2" style="width: 80%"></div>
+<div class="h-4 bg-black dark:bg-white mb-2" style="width: 60%"></div>
+<div class="h-4 bg-zinc-400 mb-2" style="width: 90%"></div>
+<div class="h-32 mt-6 flex items-end gap-2">
+<div class="flex-1 bg-primary h-[30%]"></div>
+<div class="flex-1 bg-primary h-[60%]"></div>
+<div class="flex-1 bg-primary h-[45%]"></div>
+<div class="flex-1 bg-primary h-[90%]"></div>
+<div class="flex-1 bg-primary h-[70%]"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-4 flex justify-between items-center px-2 py-4 border-t-2 border-black dark:border-white">
+<div>
+<span class="block font-display font-bold text-lg">Real-time Performance</span>
+<span class="text-xs uppercase font-bold opacity-50">Operational Intelligence</span>
+</div>
+<div class="text-right">
+<span class="block font-display font-bold text-lg text-primary">Live Now</span>
+<span class="text-xs uppercase font-bold opacity-50">99.9% Uptime</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<section class="py-24 bg-white dark:bg-zinc-950" id="about">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div class="order-2 lg:order-1">
+<div class="relative border-2 border-black dark:border-white p-2 neo-brutalism-shadow">
+<img alt="Founder Saranya" class="w-full grayscale hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADwx3lvivfcfDsPaXBNMkGbBAsPJC2mUe2M5gI1qHNMIx73yLNPuwSt79mx-xcp6bBFXrqtvkY3DAmhwP6_w79TDFOG1ed8akM40SzKgyXdqQ6zGR9xGeVRboO1B8xgSRuiPjPPAwEFb1jUcZNLFSnFehl73-B3Uem3qwdyyNzipZ0drqygbaPPvVBdi_aFF-Ac2IYe5uv9lbJ_EXTE999XvlWjHEvlGZF5kkeXaxvjSVLblMraYs-a1auv8OHQxs6-QLfJosS4DQ"/>
+<div class="absolute bottom-6 left-6 right-6 bg-white dark:bg-black border-2 border-black dark:border-white p-4">
+<p class="font-display font-bold text-xl italic">"The infrastructure isn't broken; it's just built for yesterday's problems."</p>
+<p class="mt-2 text-primary font-bold">— Saranya, Founder &amp; CEO</p>
+</div>
+</div>
+</div>
+<div class="order-1 lg:order-2">
+<span class="text-sm font-bold uppercase tracking-widest text-primary mb-4 block">Meet the Mind</span>
+<h2 class="text-5xl font-display font-bold mb-8">Data shouldn't be a black box.</h2>
+<p class="text-xl text-zinc-600 dark:text-zinc-400 mb-8 leading-relaxed">
+                    After years leading data engineering at Fortune 500s, Saranya realized most companies are sitting on a goldmine they can't access. Cuedo was founded to bridge the gap between complex infrastructure and actionable insights.
+                </p>
+<div class="grid grid-cols-2 gap-4">
+<div class="p-4 border-2 border-black dark:border-white">
+<div class="font-bold text-xl mb-1">Expert Led</div>
+<p class="text-sm opacity-70">Direct access to senior architects, no junior handoffs.</p>
+</div>
+<div class="p-4 border-2 border-black dark:border-white">
+<div class="font-bold text-xl mb-1">Agile Logic</div>
+<p class="text-sm opacity-70">We ship usable dashboards in weeks, not months.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 border-t-2 border-black dark:border-white" id="services">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex justify-between items-end mb-16">
+<div>
+<h2 class="text-5xl font-display font-bold">The Service Suite</h2>
+<p class="text-zinc-500 mt-4 text-xl">End-to-end data lifecycle management.</p>
+</div>
+<div class="hidden md:flex gap-4">
+<button class="p-4 border-2 border-black dark:border-white neo-brutalism-shadow">
+<span class="material-symbols-outlined">west</span>
+</button>
+<button class="p-4 border-2 border-black dark:border-white bg-primary neo-brutalism-shadow">
+<span class="material-symbols-outlined">east</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="border-2 border-black dark:border-white p-8 bg-white dark:bg-zinc-900 group hover:bg-primary transition-colors cursor-pointer">
+<div class="mb-8">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-black">database</span>
+</div>
+<h3 class="text-2xl font-display font-bold mb-4 group-hover:text-black">Data Engineering</h3>
+<p class="opacity-70 group-hover:text-black mb-6">Scalable ELT/ETL pipelines that centralize your siloed data sources into a single source of truth.</p>
+<ul class="text-sm font-bold group-hover:text-black space-y-2">
+<li>• Snowflake &amp; BigQuery</li>
+<li>• dbt Modeling</li>
+<li>• API Integrations</li>
+</ul>
+</div>
+<div class="border-2 border-black dark:border-white p-8 bg-white dark:bg-zinc-900 group hover:bg-primary transition-colors cursor-pointer">
+<div class="mb-8">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-black">monitoring</span>
+</div>
+<h3 class="text-2xl font-display font-bold mb-4 group-hover:text-black">Analytics &amp; Insights</h3>
+<p class="opacity-70 group-hover:text-black mb-6">Interactive dashboards that tell a story. Move from "what happened" to "why it happened".</p>
+<ul class="text-sm font-bold group-hover:text-black space-y-2">
+<li>• Executive Dashboards</li>
+<li>• Customer Analytics</li>
+<li>• Revenue Attribution</li>
+</ul>
+</div>
+<div class="border-2 border-black dark:border-white p-8 bg-white dark:bg-zinc-900 group hover:bg-primary transition-colors cursor-pointer">
+<div class="mb-8">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-black">smart_toy</span>
+</div>
+<h3 class="text-2xl font-display font-bold mb-4 group-hover:text-black">AI &amp; Machine Learning</h3>
+<p class="opacity-70 group-hover:text-black mb-6">Predictive modeling and custom LLM implementations to automate complex decision making.</p>
+<ul class="text-sm font-bold group-hover:text-black space-y-2">
+<li>• Churn Prediction</li>
+<li>• Forecasting Models</li>
+<li>• Custom AI Agents</li>
+</ul>
+</div>
+<div class="border-2 border-black dark:border-white p-8 bg-white dark:bg-zinc-900 group hover:bg-primary transition-colors cursor-pointer">
+<div class="mb-8">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-black">gavel</span>
+</div>
+<h3 class="text-2xl font-display font-bold mb-4 group-hover:text-black">Governance</h3>
+<p class="opacity-70 group-hover:text-black mb-6">Ensure your data is secure, compliant, and high-quality across all organizational levels.</p>
+<ul class="text-sm font-bold group-hover:text-black space-y-2">
+<li>• Data Catalogs</li>
+<li>• Access Control</li>
+<li>• Compliance (GDPR/SOC2)</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-zinc-100 dark:bg-zinc-900 border-b-2 border-black dark:border-white" id="why-us">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-20">
+<h2 class="text-5xl font-display font-bold mb-4">Why Partners Trust Us</h2>
+<div class="w-32 h-2 bg-primary mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="text-center">
+<div class="w-20 h-20 border-2 border-black dark:border-white bg-white dark:bg-black flex items-center justify-center mx-auto mb-6 neo-brutalism-shadow">
+<span class="material-symbols-outlined text-4xl text-primary">verified_user</span>
+</div>
+<h4 class="text-2xl font-bold mb-3">Strong Security</h4>
+<p class="opacity-70">Enterprise-grade encryption and 2FA for all data migrations and storage solutions.</p>
+</div>
+<div class="text-center">
+<div class="w-20 h-20 border-2 border-black dark:border-white bg-white dark:bg-black flex items-center justify-center mx-auto mb-6 neo-brutalism-shadow">
+<span class="material-symbols-outlined text-4xl text-primary">payments</span>
+</div>
+<h4 class="text-2xl font-bold mb-3">Flexible Models</h4>
+<p class="opacity-70">Whether it's project-based or a retainer for continuous optimization, we adapt to you.</p>
+</div>
+<div class="text-center">
+<div class="w-20 h-20 border-2 border-black dark:border-white bg-white dark:bg-black flex items-center justify-center mx-auto mb-6 neo-brutalism-shadow">
+<span class="material-symbols-outlined text-4xl text-primary">update</span>
+</div>
+<h4 class="text-2xl font-bold mb-3">Always Updated</h4>
+<p class="opacity-70">We stay on the bleeding edge of the modern data stack so you don't have to.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-white dark:bg-zinc-950" id="faq">
+<div class="max-w-4xl mx-auto px-6">
+<h2 class="text-4xl font-display font-bold text-center mb-16 uppercase tracking-tighter">Frequently Asked Questions</h2>
+<div class="space-y-4">
+<div class="border-2 border-black dark:border-white">
+<button class="w-full p-6 text-left flex justify-between items-center font-bold text-xl hover:bg-primary/10 transition-colors">
+                    How long does a typical implementation take?
+                    <span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<div class="border-2 border-black dark:border-white bg-primary text-black">
+<button class="w-full p-6 text-left flex justify-between items-center font-bold text-xl">
+                    What if our data is currently a mess?
+                    <span class="material-symbols-outlined">remove</span>
+</button>
+<div class="p-6 pt-0 font-medium">
+                    That's exactly where we start. We specialize in "messy data" cleanup. We'll audit your current sprawl and build a clean, structured pipeline that transforms chaos into clarity.
+                </div>
+</div>
+<div class="border-2 border-black dark:border-white">
+<button class="w-full p-6 text-left flex justify-between items-center font-bold text-xl hover:bg-primary/10 transition-colors">
+                    Do you work with startups or enterprises?
+                    <span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<div class="border-2 border-black dark:border-white">
+<button class="w-full p-6 text-left flex justify-between items-center font-bold text-xl hover:bg-primary/10 transition-colors">
+                    Can you help with AI strategy?
+                    <span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 border-y-2 border-black dark:border-white bg-primary" id="contact">
+<div class="max-w-7xl mx-auto px-6 text-center">
+<h2 class="text-5xl md:text-7xl font-display font-bold text-black mb-8">Ready to decode your business?</h2>
+<p class="text-xl md:text-2xl text-black font-medium mb-12 max-w-2xl mx-auto">
+            Schedule a free 30-minute diagnostic call. We'll find the leaks in your data pipeline.
+        </p>
+<button class="bg-black text-white font-bold text-2xl px-12 py-6 border-4 border-black hover:bg-zinc-800 transition-all neo-brutalism-shadow">
+            Book My Diagnostic Call
+        </button>
+</div>
+</section>
+<footer class="py-16 bg-white dark:bg-zinc-950">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+<div>
+<a class="flex flex-col leading-none group mb-6" href="#">
+<span class="text-3xl font-display font-bold tracking-tighter flex items-center gap-1">
+                        CUEDO<span class="text-primary material-symbols-outlined text-4xl">arrow_right_alt</span>
+</span>
+<span class="text-[12px] font-bold tracking-[0.2em] uppercase opacity-60 group-hover:text-primary transition-colors">Analytics</span>
+</a>
+<div class="flex gap-4">
+<a class="w-10 h-10 border-2 border-black dark:border-white flex items-center justify-center hover:bg-primary hover:text-black transition-colors" href="#">
+<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.324v-21.35c0-.732-.593-1.325-1.323-1.325z"></path></svg>
+</a>
+<a class="w-10 h-10 border-2 border-black dark:border-white flex items-center justify-center hover:bg-primary hover:text-black transition-colors" href="#">
+<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"></path></svg>
+</a>
+<a class="w-10 h-10 border-2 border-black dark:border-white flex items-center justify-center hover:bg-primary hover:text-black transition-colors" href="#">
+<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path></svg>
+</a>
+</div>
+</div>
+<div>
+<h5 class="font-display font-bold text-lg mb-6 uppercase">Service</h5>
+<ul class="space-y-4 opacity-70 font-medium">
+<li><a class="hover:text-primary" href="#">Data Engineering</a></li>
+<li><a class="hover:text-primary" href="#">AI Strategy</a></li>
+<li><a class="hover:text-primary" href="#">Business Insights</a></li>
+<li><a class="hover:text-primary" href="#">Audit &amp; Security</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-display font-bold text-lg mb-6 uppercase">Company</h5>
+<ul class="space-y-4 opacity-70 font-medium">
+<li><a class="hover:text-primary" href="#">About Us</a></li>
+<li><a class="hover:text-primary" href="#">Our Process</a></li>
+<li><a class="hover:text-primary" href="#">Case Studies</a></li>
+<li><a class="hover:text-primary" href="#">Contact</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-display font-bold text-lg mb-6 uppercase">Resources</h5>
+<ul class="space-y-4 opacity-70 font-medium">
+<li><a class="hover:text-primary" href="#">Modern Data Stack</a></li>
+<li><a class="hover:text-primary" href="#">Governance PDF</a></li>
+<li><a class="hover:text-primary" href="#">Newsletter</a></li>
+<li><a class="hover:text-primary" href="#">API Docs</a></li>
+</ul>
+</div>
+</div>
+<div class="pt-8 border-t border-black/10 dark:border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-sm opacity-50">© 2024 Cuedo Business Intelligence. All rights reserved.</p>
+<div class="flex gap-8 text-sm opacity-50">
+<a class="hover:underline" href="#">Privacy Policy</a>
+<a class="hover:underline" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+
+</body></html>
